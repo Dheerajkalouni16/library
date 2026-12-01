@@ -1,0 +1,84 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "category": "Fiction",
+      "year": 1988,
+      "available": 5
+    },
+    {
+      "id": "2",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "category": "Self Help",
+      "year": 2018,
+      "available": 8
+    },
+    {
+      "id": "3",
+      "title": "Wings of Fire",
+      "author": "A.P.J. Abdul Kalam",
+      "category": "Biography",
+      "year": 1999,
+      "available": 4
+    },
+    {
+      "id": "4",
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert Kiyosaki",
+      "category": "Finance",
+      "year": 1997,
+      "available": 6
+    },
+    {
+      "id": "5",
+      "title": "Days at the Morisaki Bookshop",
+      "author": "Satoshi Yagisawa",
+      "category": "Fiction",
+      "year": 2009,
+      "available": 10
+    },
+    {
+      "id": "6",
+      "title": "The India Way",
+      "author": "S. Jaishankar",
+      "category": "Non Fiction",
+      "year": 2020,
+      "available": 24
+    },
+    {
+      "id": "7",
+      "title": "The One",
+      "author": "Shikhar Dhawan",
+      "category": "Biography",
+      "year": 2024,
+      "available": 14
+    },
+    {
+      "id": "8",
+      "title": "The Psychology of Money",
+      "author": "Morgan Housel",
+      "category": "Finance",
+      "year": 2020,
+      "available": 7
+    },
+    {
+      "id": "9",
+      "title": "Ikigai",
+      "author": "Hector Garcia and Francesc Miralles",
+      "category": "Self Help",
+      "year": 2016,
+      "available": 12
+    },
+    {
+      "id": "10",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "category": "Classic Fiction",
+      "year": 1925,
+      "available": 3
+    }
+  ]
+}
